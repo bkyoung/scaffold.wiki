@@ -6,6 +6,7 @@ Scaffold is a command-line tool inspired by utilities such as [gk](https://githu
 ## Features
 Currently, scaffold can:
 * initialize a new go project
-  * optionally initialize go modules for the project
-  * optionally create a new github or github enterprise repository for the project
-    * link the local project to the remote, also
+  * optionally initialize go modules
+  * optionally create a new remote repository for the project (github/github enterprise)
+    * link the local project to the remote
+    * select a license
