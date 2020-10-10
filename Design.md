@@ -36,7 +36,6 @@ The obvious question, then, is why not submit patches to `kit`?  After making a 
 1. Supports any project structure that can be composed of text files and directories
 
 **Drawbacks**
-1. The original project has not been updated in years
 1. Scope of tool is limited to project creation
 1. Tool leverages templates, which somewhat limits the ultimate sophistication of its capabilities, as compared to `kit`, which generates source code files with a code generation library.
 
