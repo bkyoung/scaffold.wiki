@@ -29,7 +29,7 @@ $ kit generate service <service_name>
 The obvious question, then, is why not submit patches to `kit`?  After making a couple of minor modifications to explore the idea, our assessment is that the scope and apparent goals of `kit` are sufficiently different from what we envision that such changes would not be small patches.  Thus, we view `kit` more as inspiration for our own project than the foundation of it.
 
 ## Boilr
-`Boilr` is another neat project attempting to streamline and standardize new project creation through templating.  `Boilr` describes a project  using a JSON template, which it converts to a directory structure and text files.  Templates can be reused and shared.  Another side effect of this tool's decision to use templates is projects are not limited to the go language; and can be any type of project or language that can be composed of text files and directory structures.
+`Boilr` is another neat project attempting to streamline and standardize new project creation through templating.  `Boilr` takes a JSON template describing a project, which it converts to a directory structure and text files by rendering the template using supplied parameters.  Templates can be reused and shared.  A nice side effect of the decision to use templates is that projects are not limited to the go language; and can be any type of project or language which can be composed of text files and directory structures.
 
 **Benefits**
 1. Supports Template Libraries
