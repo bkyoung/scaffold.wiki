@@ -1,4 +1,4 @@
-# Predecessors
+# Inspirations
 At a high level, scaffold's intent is to be a tool that streamlines the process of getting a new go project up and running, that embodies our collective experience and preferences for how this should look and act.  Scaffold draws inspiration from tools such as [kit](https://github.com/GrantZheng/kit), and [boilr](https://github.com/tmrts/boilr).
 
 ## Kit
@@ -40,7 +40,8 @@ The obvious question, then, is why not submit patches to `kit`?  After making a 
 1. Tool leverages templates, which somewhat limits the ultimate sophistication of its capabilities, compared to `kit`, which generates source code files with a code generation library.
 
 # Scaffold
-Scaffold aspires to take a more holistic end-to-end view of what it means to create a new project.  There's more to a project than creating a local directory full of files.  It should be under version control.  There should be a remote repository the local files are linked to.  The project should enable collaboration with thoughtful elements such as shared git hooks.  `Kit` does amazing work organizing a project's source code, but seems to have not thought about how to build or test the code.
+Scaffold aspires to take a more holistic end-to-end view of what it means to create a new project.  There's more to a project than creating a local directory full of files.  It should be under version control.  There should be a remote repository the local files are linked to.  The project should enable collaboration with thoughtful elements such as shared git hooks.  While `kit` does an amazing job generating source code, it seems to have given no thought to how to build or test the code.
+
 ## Proposed Feature Set
 
 
