@@ -1,5 +1,5 @@
 # Design
-At a high level, the intent is to create a tool inspired by several other tools that streamlines the process of getting a new go project up and running, that embodies our collective experience and preferences for how this should look and act.  We draw inspiration from tools such as [kit](https://github.com/GrantZheng/kit), and [boilr](https://github.com/tmrts/boilr), but add our own ideas too.
+At a high level, scaffold's intent is to be a tool that streamlines the process of getting a new go project up and running, that embodies our collective experience and preferences for how this should look and act.  We draw inspiration from tools such as [kit](https://github.com/GrantZheng/kit), and [boilr](https://github.com/tmrts/boilr), but add our own ideas too.
 
 ## Kit
 `Kit` can do several interesting things, but the particular workflow of interest to us is the basic project creation workflow.
