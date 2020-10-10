@@ -1,0 +1,48 @@
+# Design
+At a high level, the intent is to create a tool inspired by several other tools that streamlines the process of getting a new go project up and running, that embodies our collective experience and preferences for how this should look and act.  We draw inspiration from tools such as [kit](https://github.com/GrantZheng/kit), and [boilr](https://github.com/tmrts/boilr), but add our own ideas too.
+
+## Kit
+`Kit` can do several interesting things, but the particular workflow of interest to us is the basic project creation workflow.
+
+The basic workflow `kit` prescribes:
+```
+# Initialize a local project (basic form)
+$ kit new service <service_name>
+
+# Edit the newly generated service interface, describing the API methods 
+$ vim <service_name>/pkg/service/service.go
+
+# Generate the project layout from the above service interface
+$ kit generate service <service_name>
+```
+**Benefits**
+1. Utilizes clean architecture
+1. Programmatically stubs out all the methods, endpoints, etc with proper error handling
+1. Super quick to get up and running since what remains is an exercise in filling in the business logic
+
+**Drawbacks**
+1. Uses a different directory structure than we use
+1. Makes different choices for default libraries to include, and in some cases includes several of the same kind (such as tracing)
+1. Kit does not include some ancillary capabilities or elements of a project we consider standard
+1. Since it uses a code generation library, it is limited to the go language
+
+The obvious question, then, is why not submit patches to `kit`?  After making a couple of minor modifications to explore the idea, our assessment is that the scope and apparent goals of `kit` are sufficiently different from what we envision that such changes would not be small patches.  Thus, we view `kit` more as inspiration for our own project than the foundation of it.
+
+## Boilr
+`Boilr` is another neat project attempting to streamline and standardize new project creation through templating.  `Boilr` describes a project  using a JSON template, which it converts to a directory structure and text files.  Templates can be reused and shared.  Another side effect of this tool's decision to use templates is projects are not limited to the go language; and can be any type of project or language that can be composed of text files and directory structures.
+
+**Benefits**
+1. Supports Template Libraries
+1. Supports any project structure that can be composed of text files and directories
+
+**Drawbacks**
+1. The original project has not been updated in years
+1. Scope of tool is limited to project creation
+1. Tool leverages templates, which somewhat limits the ultimate sophistication of its capabilities, as compared to `kit`, which generates source code files with a code generation library.
+
+## Proposed Feature Set
+
+
+### Workflows
+### Project Layout
+### Libraries
