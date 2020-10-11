@@ -67,32 +67,32 @@ At a high level, after initializing a new project with scaffold we expect the fo
 1. The local git project will resemble:
     ```
     ├── .githooks
-│   └── pre-commit
-├── .gitignore
-├── LICENSE
-├── Makefile
-├── README.md
-├── cmd
-│   ├── main.go
-│   └── service
-│       ├── service.go
-│       └── service_test.go
-├── docker
-│   ├── Dockerfile
-│   └── docker-compose.yaml
-├── go.mod
-├── go.sum
-├── internal
-│   └── service
-│       ├── middleware.go
-│       ├── service.go
-│       └── service_test.go
-└── kubernetes
-    ├── DEPLOYMENT.md
-    ├── SETUP.md
-    ├── deployment.yaml
-    ├── ingress.yaml
-    └── service.yaml
+    │   └── pre-commit
+    ├── .gitignore
+    ├── LICENSE
+    ├── Makefile
+    ├── README.md
+    ├── cmd
+    │   ├── main.go
+    │   └── service
+    │       ├── service.go
+    │       └── service_test.go
+    ├── docker
+    │   ├── Dockerfile
+    │   └── docker-compose.yaml
+    ├── go.mod
+    ├── go.sum
+    ├── internal
+    │   └── service
+    │       ├── middleware.go
+    │       ├── service.go
+    │       └── service_test.go
+    └── kubernetes
+        ├── DEPLOYMENT.md
+        ├── SETUP.md
+        ├── deployment.yaml
+        ├── ingress.yaml
+        └── service.yaml
     ```
     - `.githooks/pre-commit` which performs `go fmt`, `go lint`, and `go vet`
     - `README.md` detailing how to enable `githooks` and conduct local development and testing
