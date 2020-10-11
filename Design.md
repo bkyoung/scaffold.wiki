@@ -110,3 +110,13 @@ At a high level, after initializing a new project with scaffold we expect the fo
 ### Workflows
 ### Project Layout
 ### Libraries
+Our preferences for various libraries include (if you need more than the stdlib for something):
+- [cobra](https://github.com/spf13/cobra)
+- [viper](https://github.com/spf13/viper)
+- [afero](https://github.com/spf13/afero)
+- [opentracing](https://github.com/opentracing/opentracing-go)
+- [pgx](https://github.com/jackc/pgx)
+- [scany](https://github.com/georgysavva/scany)
+- [testify](https://github.com/stretchr/testify)
+- [go-chi](https://github.com/go-chi/chi)
+- [go-kit](https://github.com/go-kit/kit)
