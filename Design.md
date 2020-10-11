@@ -1,8 +1,8 @@
 ### On This Page
-[Inspirations](#inspirations)
+- [Inspirations](#inspirations)
     * [Kit](#kit)
     * [Boilr](#boilr)
-[Scaffold](#scaffold)
+- [Scaffold](#scaffold)
     * [Proposed Feature Set](#proposed-feature-set)
         * [Workflows](#workflows)
         * [Project Layout](#project-layout)
