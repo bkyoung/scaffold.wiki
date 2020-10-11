@@ -4,8 +4,8 @@
     * [Boilr](#boilr)
 - [Scaffold](#scaffold)
     * [Proposed Feature Set](#proposed-feature-set)
-        * [Workflows](#workflows)
         * [Project Layout](#project-layout)
+        * [Workflows](#workflows)
         * [Libraries](#libraries)
 # Inspirations
 At a high level, scaffold's intent is to be a tool to streamline the process of getting a new go project up and running, which embodies our collective experience and preferences for how this should look and act.  Scaffold draws inspiration from tools such as [kit](https://github.com/GrantZheng/kit), and [boilr](https://github.com/tmrts/boilr).
@@ -61,6 +61,7 @@ Initially, scaffold will target the following toolchain, but be designed to allo
 1. Docker and Docker Compose
 1. Kubernetes [OPTIONAL]
 
+### Project Layout
 At a high level, after initializing a new project with scaffold we expect the following statements to be true:
 1. A git remote will exist at the specified repository URL
 1. A local checkout of the git project will exist
@@ -108,7 +109,6 @@ At a high level, after initializing a new project with scaffold we expect the fo
     - `cmd/` and `internal/` contain project source code
 
 ### Workflows
-### Project Layout
 ### Libraries
 Our preferences for various libraries include (if you need more than the stdlib for something):
 - [cobra](https://github.com/spf13/cobra)
