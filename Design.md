@@ -34,6 +34,7 @@ The obvious question, then, is why not submit patches to `kit`?  After making a 
 **Benefits**
 1. Supports Template Libraries
 1. Supports any project structure that can be composed of text files and directories
+1. Can leverage a central repository of templates (i.e. a library)
 
 **Drawbacks**
 1. Scope of tool is limited to project creation on local disk
