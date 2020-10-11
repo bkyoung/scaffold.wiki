@@ -57,7 +57,7 @@ Initially, scaffold will target the following toolchain, but be designed to allo
 1. Go
 1. Go Kit
 1. Git (Github and Github Enterprise)
-1. Make
+1. Make/Mage
 1. Docker and Docker Compose
 1. Kubernetes [OPTIONAL]
 
