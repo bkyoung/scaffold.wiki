@@ -80,8 +80,13 @@ At a high level, after initializing a new project with scaffold we expect the fo
     ├── docker
     │   ├── Dockerfile
     │   └── docker-compose.yaml
+    ├── endpoint
+    │   └── endpoint.go
     ├── go.mod
     ├── go.sum
+    ├── http
+    │   ├── handler.go
+    │   └── handler_test.go
     ├── internal
     │   └── service
     │       ├── middleware.go
