@@ -50,10 +50,57 @@ The obvious question, then, is why not submit patches to `kit`?  After making a 
 1. Tool leverages templates, which somewhat limits the ultimate sophistication of its capabilities, compared to `kit`, which generates source code files with a code generation library.
 
 # Scaffold
-Scaffold aspires to take a more holistic end-to-end view of what it means to create a new project.  There's more to a project than creating a local directory full of files.  It should be under version control.  There should be a remote repository the local files are linked to.  The project should enable collaboration with thoughtful elements such as shared git hooks.  While `kit` does an amazing job generating source code, it seems to have given no thought to how to build or test the code.
+Scaffold aspires to encompass a more complete scope when defining what it takes to create a new project than cited sources of inspiration.  There's more to a project than creating a local directory with some files, even if those files are a fairly complete, well considered set of source files.  The project should be under version control.  There should be a remote repository the local project is linked to.  The project should empower and promote consistency through thoughtful elements such as shared git hooks; and local development and testing capabilities which are easily reproducible by others and are as similar to the automated CI/CD pipeline as possible.  In general, scaffold seeks to make the "right" path the easiest path to take.
 
 ## Proposed Feature Set
+Initially, scaffold will target the following toolchain, but be designed to allow for extension to include other options over time:
+1. Go
+1. Go Kit
+1. Git (Github and Github Enterprise)
+1. Make
+1. Docker and Docker Compose
+1. Kubernetes [OPTIONAL]
 
+At a high level, after initializing a new project with scaffold we expect the following statements to be true:
+1. A git remote will exist at the specified repository URL [OPTIONAL]
+1. A local checkout of the git project will exist
+1. The local git project will resemble:
+    ```
+    ├── .githooks
+│   └── pre-commit
+├── .gitignore
+├── LICENSE
+├── Makefile
+├── README.md
+├── cmd
+│   ├── main.go
+│   └── service
+│       ├── service.go
+│       └── service_test.go
+├── docker
+│   ├── Dockerfile
+│   └── docker-compose.yaml
+├── go.mod
+├── go.sum
+├── internal
+│   └── service
+│       ├── middleware.go
+│       ├── service.go
+│       └── service_test.go
+└── kubernetes
+    ├── DEPLOYMENT.md
+    ├── SETUP.md
+    ├── deployment.yaml
+    ├── ingress.yaml
+    └── service.yaml
+    ```
+    - `.githooks/pre-commit` which performs `go fmt`, `go lint`, and `go vet`
+    - `README.md` detailing how to enable `githooks` and conduct local development and testing
+    - `LICENSE`
+    - `Makefile` to manage local development and testing
+    - `docker/` containing `Dockerfile` and `docker-compose.yaml` files for easily running the project dev environment locally
+    - `kubernetes/` with necessary manifests to deploy the application into a Kubernetes environment (if selected)
+    - `cmd/` and `internal/` contain project source code
 
 ### Workflows
 ### Project Layout
