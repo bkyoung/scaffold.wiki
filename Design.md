@@ -1,3 +1,12 @@
+### On This Page
+[Inspirations](#inspirations)
+    * [Kit](#kit)
+    * [Boilr](#boilr)
+[Scaffold](#scaffold)
+    * [Proposed Feature Set](#proposed-feature-set)
+        * [Workflows](#workflows)
+        * [Project Layout](#project-layout)
+        * [Libraries](#libraries)
 # Inspirations
 At a high level, scaffold's intent is to be a tool to streamline the process of getting a new go project up and running, that embodies our collective experience and preferences for how this should look and act.  Scaffold draws inspiration from tools such as [kit](https://github.com/GrantZheng/kit), and [boilr](https://github.com/tmrts/boilr).
 
