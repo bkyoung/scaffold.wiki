@@ -62,7 +62,7 @@ Initially, scaffold will target the following toolchain, but be designed to allo
 1. Kubernetes [OPTIONAL]
 
 At a high level, after initializing a new project with scaffold we expect the following statements to be true:
-1. A git remote will exist at the specified repository URL [OPTIONAL]
+1. A git remote will exist at the specified repository URL
 1. A local checkout of the git project will exist
 1. A local project will resemble:
     ```
