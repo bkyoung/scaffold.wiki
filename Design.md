@@ -8,12 +8,12 @@
         * [Project Layout](#project-layout)
         * [Libraries](#libraries)
 # Inspirations
-At a high level, scaffold's intent is to be a tool to streamline the process of getting a new go project up and running, that embodies our collective experience and preferences for how this should look and act.  Scaffold draws inspiration from tools such as [kit](https://github.com/GrantZheng/kit), and [boilr](https://github.com/tmrts/boilr).
+At a high level, scaffold's intent is to be a tool to streamline the process of getting a new go project up and running, which embodies our collective experience and preferences for how this should look and act.  Scaffold draws inspiration from tools such as [kit](https://github.com/GrantZheng/kit), and [boilr](https://github.com/tmrts/boilr).
 
 ## Kit
-`Kit` can do several interesting things, but the particular workflow of interest to us is the basic project creation workflow.
+`Kit` is a go code generation tool for quickly laying out a project structure based on [go-kit](https://github.com/go-kit/kit).   It can do several interesting things, but the particular workflow of interest to us is the basic project creation workflow.
 
-The basic workflow `kit` prescribes:
+The basic project creation workflow using `kit`:
 ```
 # Initialize a local project (basic form)
 $ kit new service <service_name>
